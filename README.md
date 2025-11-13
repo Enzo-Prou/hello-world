@@ -1,2 +1,2 @@
 # hello-world
-This repository is for practicing the GitHub Flow.
+Je suis Enzo et je suis étudiant à l'ENSC.
